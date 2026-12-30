@@ -26,7 +26,7 @@
 		</data>
 		<key>Headers/RGLCCamera.h</key>
 		<data>
-		HJiHm2swsM+YZD+RKJCQl78GikQ=
+		vte19HRHHerbfI320ouaIvognb4=
 		</data>
 		<key>Headers/RGLCCameraCapturePhotoOutput.h</key>
 		<data>
@@ -92,6 +92,10 @@
 		<data>
 		4N0JXUEa4TrwIsM4Gdfq92BzcW4=
 		</data>
+		<key>Headers/RGLCMainThreadHelper.h</key>
+		<data>
+		mhOCudRBtW+wlCOSWEjN/ZEglJM=
+		</data>
 		<key>Headers/RGLCNetworkReachabilityManager.h</key>
 		<data>
 		49qnS9jZ23+7MBff9nZrSqJGLtA=
@@ -138,55 +142,55 @@
 		</data>
 		<key>Headers/RGLCustomUIViewBuilder.h</key>
 		<data>
-		OblYfys9luevcYhRshjqMVBTsGA=
+		aXnSYaJYMW/pEQmeoL4M2ICjEwE=
 		</data>
 		<key>Headers/RegulaCommon-Swift.h</key>
 		<data>
-		kggU8je1FbhcMSg/MjN0GlmcauE=
+		UFyfsTQcHX7EQrV5bz5z9+fVVXA=
 		</data>
 		<key>Headers/RegulaCommon.h</key>
 		<data>
-		GeDWThVUSX0Rf6amuVXoVZ27CJc=
+		I5aSBAruenc/tBQEJJ9uLu+wRDk=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		emFqRI/zDiG/OFjqhmA8x3C9inU=
+		d6T2lgDmhsscMyuQkZ7IacF+yYU=
 		</data>
 		<key>Modules/RegulaCommon.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		VBVQFhAysQ2/eSHQYcgrGzSJRmY=
+		RvVrd3Oa5z2N9uS66MR2agRP5bI=
 		</data>
 		<key>Modules/RegulaCommon.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		/13knnH9woUCkHl37gO/ohP7tEo=
+		IjYr6ImKvVvPm8yTVMK0l7+FWJg=
 		</data>
 		<key>Modules/RegulaCommon.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ALvyeBzM/r/L+T4UPBpcgBfg8XE=
+		aMKcbOzEJSAxw8DJU0HcS3aexLQ=
 		</data>
 		<key>Modules/RegulaCommon.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		/13knnH9woUCkHl37gO/ohP7tEo=
+		IjYr6ImKvVvPm8yTVMK0l7+FWJg=
 		</data>
 		<key>Modules/RegulaCommon.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		VBVQFhAysQ2/eSHQYcgrGzSJRmY=
+		RvVrd3Oa5z2N9uS66MR2agRP5bI=
 		</data>
 		<key>Modules/RegulaCommon.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		aqC+ZOK2Rvjqz8BE7aXQoX9NdsI=
+		yRuiNusRmux9+/RkGDwX02pEajo=
 		</data>
 		<key>Modules/RegulaCommon.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		xzvxiTajJ3Md2+pJWrsbCh3k9N8=
+		CjPSmEfb5phw9TSXY9eH2lPYyrc=
 		</data>
 		<key>Modules/RegulaCommon.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		aqC+ZOK2Rvjqz8BE7aXQoX9NdsI=
+		yRuiNusRmux9+/RkGDwX02pEajo=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		RPjlD70kH5giymBK4pICRT10vPk=
+		+ONGj0gnxfVAiPqvie9QsKMSyKA=
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
@@ -238,7 +242,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JtuQVgW6iIwAy+FPMUM7XooVEBarIBgI0XnRzRiOFrI=
+			jLB1vbkht+EajNxWED5+pioZn5y01IhwKpefQyjOfHY=
 			</data>
 		</dict>
 		<key>Headers/RGLCCameraCapturePhotoOutput.h</key>
@@ -353,6 +357,13 @@
 			Ouh9dqR4fXPZw8w9l/OBG8g2/HAEkqopDKZXj1WGQQ4=
 			</data>
 		</dict>
+		<key>Headers/RGLCMainThreadHelper.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			6GWaaSS6nXvx5Y1bUOZe4OxopZ2/m4k2KowZvFAFMww=
+			</data>
+		</dict>
 		<key>Headers/RGLCNetworkReachabilityManager.h</key>
 		<dict>
 			<key>hash2</key>
@@ -434,84 +445,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			348V62sCAUOhUMI95SetgqcZFZPmy2BM5PgneOGOfXc=
+			eolk38wAz2TwcZv6Pqu0BFdwZeYFOHEpPj9t+fdOVMY=
 			</data>
 		</dict>
 		<key>Headers/RegulaCommon-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2YO3jHgykXW8DdytlHf+zdMf6hJ8ikuwEWG5I23aM+s=
+			gr9K5nOPGDYz/AEhyq7Il5UHLg60p0vZmI0D0sWAk+E=
 			</data>
 		</dict>
 		<key>Headers/RegulaCommon.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PtljWbi90geZwmqgjGJbujWMs1ZfjlMHGi3knpNKito=
+			q3c3PloYRU3MVlym2+fol3qgtS6PInR9y526tDacohk=
 			</data>
 		</dict>
 		<key>Modules/RegulaCommon.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LqvwmXIyyaC3alXbxNVD5qwAClORVb/YHGdsNMdP0mk=
+			u2aftUfBD7grs3nQToWOARUzbqvutT5avxgPRRhCp9w=
 			</data>
 		</dict>
 		<key>Modules/RegulaCommon.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			a25YkptR0Nj+ETu5plhKUb78zudK+5mD8Al2820Qqac=
+			O4Z8ICzWMSoOaqRz47I0/kVa6WKBb7rVf5SGv3wZVc8=
 			</data>
 		</dict>
 		<key>Modules/RegulaCommon.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			K1vfeQ4OiRxX0k7v2WrgWBaA8kwIrUfqeouCsUuItME=
+			hfU7C/eRSJ9J1NBGF0hMOBDhgEwRn+psSH1R95Ze2uI=
 			</data>
 		</dict>
 		<key>Modules/RegulaCommon.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			a25YkptR0Nj+ETu5plhKUb78zudK+5mD8Al2820Qqac=
+			O4Z8ICzWMSoOaqRz47I0/kVa6WKBb7rVf5SGv3wZVc8=
 			</data>
 		</dict>
 		<key>Modules/RegulaCommon.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LqvwmXIyyaC3alXbxNVD5qwAClORVb/YHGdsNMdP0mk=
+			u2aftUfBD7grs3nQToWOARUzbqvutT5avxgPRRhCp9w=
 			</data>
 		</dict>
 		<key>Modules/RegulaCommon.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OQzm+jmy5xU2ThMBesybljf4n3AzCVQJJSwB/Vm1tn8=
+			qwLqABdM9kO9Er6/am5M+mM+PL7OKZSwifNuMGMhazw=
 			</data>
 		</dict>
 		<key>Modules/RegulaCommon.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OeO91/cbihMENfXG6D6PFb34StKuUtbXUTHaintyURU=
+			yaC1bpx3VFn5VwSTLyi6kAelTRTBAbh2RqpBhV4+5UI=
 			</data>
 		</dict>
 		<key>Modules/RegulaCommon.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OQzm+jmy5xU2ThMBesybljf4n3AzCVQJJSwB/Vm1tn8=
+			qwLqABdM9kO9Er6/am5M+mM+PL7OKZSwifNuMGMhazw=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7J7+vQMz9cWE8mWwujRWcivzvyJzzNMffC2J76UesLg=
+			R7QopBBGdE6VTxCFKuM5omVbyUn3OWqK1yg3OeKVU1E=
 			</data>
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>

@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Akademska titula";
 "strAccessKeyIncorrect" = "Neispravan pristupni ključ";
 "strAccessibilityCameraButton" = "Snimite sliku i započnite obradu";
+"strAccessibilityChangeFrameButton" = "Promijeni okvir kamere";
 "strAccessibilityCloseButton" = "Zatvoriti";
+"strAccessibilitySkipButton" = "Preskoči stranicu";
+"strAccessibilitySwapCameraButton" = "Promijeni kameru";
 "strAccessibilityTorchButton" = "Svjetiljka";
 "strAccompaniedby" = "U pratnji";
 "strAddress" = "Adresa";

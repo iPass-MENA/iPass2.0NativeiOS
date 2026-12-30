@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Akademisk titel";
 "strAccessKeyIncorrect" = "Forkert adgangsnøgle";
 "strAccessibilityCameraButton" = "Tag et billede og start behandling";
+"strAccessibilityChangeFrameButton" = "Skift kameraramme";
 "strAccessibilityCloseButton" = "Luk";
+"strAccessibilitySkipButton" = "Skip side";
+"strAccessibilitySwapCameraButton" = "Skift kamera";
 "strAccessibilityTorchButton" = "Lygte";
 "strAccompaniedby" = "Akkompagneret af";
 "strAddress" = "Adresse";

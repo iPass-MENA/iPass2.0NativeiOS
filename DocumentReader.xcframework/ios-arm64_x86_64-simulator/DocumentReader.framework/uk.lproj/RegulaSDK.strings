@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Академічне звання";
 "strAccessKeyIncorrect" = "Неправильний ключ доступу";
 "strAccessibilityCameraButton" = "Зробити знімок і запустити обробку";
+"strAccessibilityChangeFrameButton" = "Змінити рамку камери";
 "strAccessibilityCloseButton" = "Закрити";
+"strAccessibilitySkipButton" = "Пропустити сторінку";
+"strAccessibilitySwapCameraButton" = "Перемкнути камеру";
 "strAccessibilityTorchButton" = "Ліхтарик";
 "strAccompaniedby" = "Супроводжуюча особа";
 "strAddress" = "Адреса";

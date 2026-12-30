@@ -26,7 +26,7 @@
 		</data>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCCamera.h</key>
 		<data>
-		HJiHm2swsM+YZD+RKJCQl78GikQ=
+		vte19HRHHerbfI320ouaIvognb4=
 		</data>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCCameraCapturePhotoOutput.h</key>
 		<data>
@@ -92,6 +92,10 @@
 		<data>
 		4N0JXUEa4TrwIsM4Gdfq92BzcW4=
 		</data>
+		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCMainThreadHelper.h</key>
+		<data>
+		mhOCudRBtW+wlCOSWEjN/ZEglJM=
+		</data>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCNetworkReachabilityManager.h</key>
 		<data>
 		49qnS9jZ23+7MBff9nZrSqJGLtA=
@@ -138,39 +142,39 @@
 		</data>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCustomUIViewBuilder.h</key>
 		<data>
-		OblYfys9luevcYhRshjqMVBTsGA=
+		aXnSYaJYMW/pEQmeoL4M2ICjEwE=
 		</data>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RegulaCommon-Swift.h</key>
 		<data>
-		He7I2rqX83kzUz25u9C2IpnPU74=
+		5Dj2mIRerW/gLWPTAFrmas7se0A=
 		</data>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RegulaCommon.h</key>
 		<data>
-		GeDWThVUSX0Rf6amuVXoVZ27CJc=
+		I5aSBAruenc/tBQEJJ9uLu+wRDk=
 		</data>
 		<key>ios-arm64/RegulaCommon.framework/Info.plist</key>
 		<data>
-		qGOdPODHWNJi9jmFVMgIPOiTLZQ=
+		QNMgcF7z9WG6Mw0RpUdiTHv3RWA=
 		</data>
 		<key>ios-arm64/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		VBVQFhAysQ2/eSHQYcgrGzSJRmY=
+		RvVrd3Oa5z2N9uS66MR2agRP5bI=
 		</data>
 		<key>ios-arm64/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		rihu8Kfrnt5sWBeNNRsAxS46zWs=
+		UMa2+3hSb+DJ7FP3dMMHEuwk80g=
 		</data>
 		<key>ios-arm64/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		+qD+semLaKFaPrO5pCXzNEYp5Jc=
+		hk+uBmhWeqxc5FjF9qDTOVuHiXA=
 		</data>
 		<key>ios-arm64/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		rihu8Kfrnt5sWBeNNRsAxS46zWs=
+		UMa2+3hSb+DJ7FP3dMMHEuwk80g=
 		</data>
 		<key>ios-arm64/RegulaCommon.framework/Modules/module.modulemap</key>
 		<data>
-		RPjlD70kH5giymBK4pICRT10vPk=
+		+ONGj0gnxfVAiPqvie9QsKMSyKA=
 		</data>
 		<key>ios-arm64/RegulaCommon.framework/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -182,11 +186,11 @@
 		</data>
 		<key>ios-arm64/RegulaCommon.framework/RegulaCommon</key>
 		<data>
-		2603A9Q4btTXk0Vmq2d2rnBSmyc=
+		6M7+XdN2IJfJEvs4hRUmmLKx2+I=
 		</data>
 		<key>ios-arm64/RegulaCommon.framework/_CodeSignature/CodeResources</key>
 		<data>
-		vcNqeEjTYpAsBj8MPKEkV+vStW0=
+		tebyty3CPwQNOCIro0XAoLjiR4c=
 		</data>
 		<key>ios-arm64/dSYMs/RegulaCommon.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -194,11 +198,11 @@
 		</data>
 		<key>ios-arm64/dSYMs/RegulaCommon.framework.dSYM/Contents/Resources/DWARF/RegulaCommon</key>
 		<data>
-		oMHgGumXfx+IxOGp7MFl5GzzQ7E=
+		K2jZWf87NTTmh2ft+PnDtzhkOnQ=
 		</data>
 		<key>ios-arm64/dSYMs/RegulaCommon.framework.dSYM/Contents/Resources/Relocations/aarch64/RegulaCommon.yml</key>
 		<data>
-		OWKV7S8N1QnbksG/TJrtBXDY+xI=
+		LrD6M54RP95wg+p+U1pDBf/7Gxg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/CIImage+RGLCUIInterfaceOrientation.h</key>
 		<data>
@@ -222,7 +226,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCCamera.h</key>
 		<data>
-		HJiHm2swsM+YZD+RKJCQl78GikQ=
+		vte19HRHHerbfI320ouaIvognb4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCCameraCapturePhotoOutput.h</key>
 		<data>
@@ -288,6 +292,10 @@
 		<data>
 		4N0JXUEa4TrwIsM4Gdfq92BzcW4=
 		</data>
+		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCMainThreadHelper.h</key>
+		<data>
+		mhOCudRBtW+wlCOSWEjN/ZEglJM=
+		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCNetworkReachabilityManager.h</key>
 		<data>
 		49qnS9jZ23+7MBff9nZrSqJGLtA=
@@ -334,55 +342,55 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCustomUIViewBuilder.h</key>
 		<data>
-		OblYfys9luevcYhRshjqMVBTsGA=
+		aXnSYaJYMW/pEQmeoL4M2ICjEwE=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RegulaCommon-Swift.h</key>
 		<data>
-		kggU8je1FbhcMSg/MjN0GlmcauE=
+		UFyfsTQcHX7EQrV5bz5z9+fVVXA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RegulaCommon.h</key>
 		<data>
-		GeDWThVUSX0Rf6amuVXoVZ27CJc=
+		I5aSBAruenc/tBQEJJ9uLu+wRDk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Info.plist</key>
 		<data>
-		emFqRI/zDiG/OFjqhmA8x3C9inU=
+		d6T2lgDmhsscMyuQkZ7IacF+yYU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		VBVQFhAysQ2/eSHQYcgrGzSJRmY=
+		RvVrd3Oa5z2N9uS66MR2agRP5bI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		/13knnH9woUCkHl37gO/ohP7tEo=
+		IjYr6ImKvVvPm8yTVMK0l7+FWJg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ALvyeBzM/r/L+T4UPBpcgBfg8XE=
+		aMKcbOzEJSAxw8DJU0HcS3aexLQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		/13knnH9woUCkHl37gO/ohP7tEo=
+		IjYr6ImKvVvPm8yTVMK0l7+FWJg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		VBVQFhAysQ2/eSHQYcgrGzSJRmY=
+		RvVrd3Oa5z2N9uS66MR2agRP5bI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		aqC+ZOK2Rvjqz8BE7aXQoX9NdsI=
+		yRuiNusRmux9+/RkGDwX02pEajo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		xzvxiTajJ3Md2+pJWrsbCh3k9N8=
+		CjPSmEfb5phw9TSXY9eH2lPYyrc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		aqC+ZOK2Rvjqz8BE7aXQoX9NdsI=
+		yRuiNusRmux9+/RkGDwX02pEajo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/module.modulemap</key>
 		<data>
-		RPjlD70kH5giymBK4pICRT10vPk=
+		+ONGj0gnxfVAiPqvie9QsKMSyKA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -394,11 +402,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/RegulaCommon</key>
 		<data>
-		YLcqlCvaGKIUX/GzhGPOwKcF5+4=
+		1R1x1f9UwcnXZzYMWHTR0mBynlQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/_CodeSignature/CodeResources</key>
 		<data>
-		Rcf0Hev05Y/irNBT+GXMtq9JMVA=
+		QDi7uTs5Yz4vBTVMb011nq3PRcA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/RegulaCommon.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -406,25 +414,21 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/RegulaCommon.framework.dSYM/Contents/Resources/DWARF/RegulaCommon</key>
 		<data>
-		AH6dw8PdWwBNkaGRTeri14XfLCk=
+		WhjZwJobpGijxknW09rr6AJFPE4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/RegulaCommon.framework.dSYM/Contents/Resources/Relocations/aarch64/RegulaCommon.yml</key>
 		<data>
-		RNWgkn3AKixH5TpGmc8EE2sPma4=
+		4DlSFy+4Mt37jexw9YuskGzyJxI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/RegulaCommon.framework.dSYM/Contents/Resources/Relocations/x86_64/RegulaCommon.yml</key>
 		<data>
-		E93YhGIMgob+SVq+uwf+VAyG0p0=
+		/8266cmN0+ePEiF6kaYdljzRdF0=
 		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/CIImage+RGLCUIInterfaceOrientation.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			jDpVYxh26EesV2tWWyDdlden/Rs=
-			</data>
 			<key>hash2</key>
 			<data>
 			nXTpAtBdiviCOwaOPefwCsJ3Q48h7762D/gSSDCrv+4=
@@ -432,10 +436,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/CVPixelBufferRef+RGLCAdditions.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			OQd/JoZXnyXsv416ZLxBhrwYwIw=
-			</data>
 			<key>hash2</key>
 			<data>
 			W+Vz4wInLYp/oRfQuo/lZqrsGE80mPfZG30lfBZa2B8=
@@ -443,10 +443,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/NSBundle+RGLCSDKBundle.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			TEbIDXeO+beijPziRwM9TX4Oh8g=
-			</data>
 			<key>hash2</key>
 			<data>
 			NzgS1amItlxnKvdmU7796HoH2vYtatT2h4eg6vxCHNc=
@@ -454,10 +450,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/NSError+RGLCAdditions.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			pGpOzJmyK6eZxZMPAeapFcIodK4=
-			</data>
 			<key>hash2</key>
 			<data>
 			XovhiaVrlo88HdmVk2TQPywrDcH/IB//UwKn5AHBSs8=
@@ -465,10 +457,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCBaseViewController.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			tpNJgwvcv5+pwZLZ5FYbAOFPeg0=
-			</data>
 			<key>hash2</key>
 			<data>
 			H5HFarCE1GzMDD28Ai/qRbNAXg+3pdQqApPMU3iWvsM=
@@ -476,21 +464,13 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCCamera.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			HJiHm2swsM+YZD+RKJCQl78GikQ=
-			</data>
 			<key>hash2</key>
 			<data>
-			JtuQVgW6iIwAy+FPMUM7XooVEBarIBgI0XnRzRiOFrI=
+			jLB1vbkht+EajNxWED5+pioZn5y01IhwKpefQyjOfHY=
 			</data>
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCCameraCapturePhotoOutput.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			WqcUgBbv47vWUMHZq+pWPyVSlh4=
-			</data>
 			<key>hash2</key>
 			<data>
 			IYfK3xVLWjw4u1me8lewprXoUVPskQ7riy1+aCX0dxI=
@@ -498,10 +478,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCCameraConfiguration.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ntDmejJuWZDzswg9+7BKMr/034Y=
-			</data>
 			<key>hash2</key>
 			<data>
 			saKDZoYD6kUKKIhr6sJ3aC1r6A4WenNjK8PRZmsMKWs=
@@ -509,10 +485,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCCameraDevice.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			mr0EAb2pMbOXqPy5NlCY9GAT8vQ=
-			</data>
 			<key>hash2</key>
 			<data>
 			gxQ9N3CwQZnwnwV1aWrWK46IWO3PchfTniWFVnzNPDc=
@@ -520,10 +492,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCCameraMetadataDetectFacesPlugin.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			kM5HuaAUVCcK3Noe+j36vuJWAIw=
-			</data>
 			<key>hash2</key>
 			<data>
 			4DVFCCCg4KiKf5Mq9ka1dp9Almu5OycblJyD+z0T7f0=
@@ -531,10 +499,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCCameraMetadataPlugin.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			AX0XN8+NEz6R/jGCfhOh0zHj4SA=
-			</data>
 			<key>hash2</key>
 			<data>
 			hbtCJLee5iqv0krDZ76Pvmzw6qwbatLF2yvcb8BKzcU=
@@ -542,10 +506,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCCameraOutput.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Utzdt4HwsjTjtJ48V0/0YuvXLu4=
-			</data>
 			<key>hash2</key>
 			<data>
 			nveFWmb0kl26kjRfAWsiy9sjINwhcDK7EpORPULr9sQ=
@@ -553,10 +513,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCCameraPhotoCaptureTask.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			6dwWHQyh3iPFLbOiU0UcBByN0ZE=
-			</data>
 			<key>hash2</key>
 			<data>
 			0OIkE5mLcXGxWyVILtGl68RLmUI7gS2KW3ZoXA2u9Sw=
@@ -564,10 +520,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCCameraPreviewView.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			zgD0WJMSjqhlhgXyYxlEJ09aTOA=
-			</data>
 			<key>hash2</key>
 			<data>
 			STzwZoQ8kAwOsqMyUOBmGl9zVkS6gTtZcVe0v1vGL80=
@@ -575,10 +527,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCCameraSampleBufferPlugin.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			MBqI6JBtmi2GVFkOMe6112Vy1ME=
-			</data>
 			<key>hash2</key>
 			<data>
 			/kwUpPM7bWDb4fQk0Gck3vrpIeuFmII8W1dnh1iGhno=
@@ -586,10 +534,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCCameraSynchronizedDataPlugin.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			BnzlpxuhE2Ka1QQeLgr1mG+7w8c=
-			</data>
 			<key>hash2</key>
 			<data>
 			U7+WzSHWfa/K3yOV+qoKcAQF+Noi1V8BWbPpeNAUo+s=
@@ -597,10 +541,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCEnvironmentMetadata.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			M07m8xh4GrD1bv3zmqQkkRGaCTk=
-			</data>
 			<key>hash2</key>
 			<data>
 			EL7cQMGGnX01i0EI7/NViJmETcL9aafKJrT4T0XNgFg=
@@ -608,10 +548,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCHTTPRequestSerializer.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Z9QGMJhfzJJ7ekLOvDF3Lt0Yr2Y=
-			</data>
 			<key>hash2</key>
 			<data>
 			Y1q5BGsRzQK06m8F4sfoKNwz8bSxD01tvy1M9DNPVvs=
@@ -619,10 +555,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCHTTPResponseSerializer.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			+IFmZ8x5yXOm/bHBe53DAs9pHCA=
-			</data>
 			<key>hash2</key>
 			<data>
 			yxqand0M59PgNz8qW4/mwePhp5a2pDM53cbapYDiRVk=
@@ -630,10 +562,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCHTTPSessionManager.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			A7cx4c9rUBoPHkVzP6nwbv+JAz4=
-			</data>
 			<key>hash2</key>
 			<data>
 			ic9apaT8a/Q8+GkCbATMG2y+EL6qq2AleedyIYc/fO4=
@@ -641,10 +569,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCLogger.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			lkuXbE2GFSceSFPp46geEYvJOpg=
-			</data>
 			<key>hash2</key>
 			<data>
 			Dguoy5dDnCYsrMGyjwtCCRd75U5JPV5vU3GUpy/pNZA=
@@ -652,21 +576,20 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCLoggingViewController.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			4N0JXUEa4TrwIsM4Gdfq92BzcW4=
-			</data>
 			<key>hash2</key>
 			<data>
 			Ouh9dqR4fXPZw8w9l/OBG8g2/HAEkqopDKZXj1WGQQ4=
 			</data>
 		</dict>
+		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCMainThreadHelper.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			6GWaaSS6nXvx5Y1bUOZe4OxopZ2/m4k2KowZvFAFMww=
+			</data>
+		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCNetworkReachabilityManager.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			49qnS9jZ23+7MBff9nZrSqJGLtA=
-			</data>
 			<key>hash2</key>
 			<data>
 			zmrDGi28lbLbtacSQN5UeCImEvda0yxP1wuBp8VRLNc=
@@ -674,10 +597,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCProvider.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			S64LkjvZr8UabtGdh2Qpxjk7AtI=
-			</data>
 			<key>hash2</key>
 			<data>
 			36CspCMXr29vPTdqVxQBx2H2MB9yx6G+5dkNfhf2mDA=
@@ -685,10 +604,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCProviderHTTPMethod.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			sDH/B4DAeLyMcTsJmZ2J4QGgL8M=
-			</data>
 			<key>hash2</key>
 			<data>
 			55F5ESi35ZehTBEksYjCvmXWP9pNFXquk09HN7pvuOg=
@@ -696,10 +611,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCProviderTarget.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Xn31hx/trlD0tKFc0gQNAK/mpoc=
-			</data>
 			<key>hash2</key>
 			<data>
 			c/nXhUB3TtmonpgtKS+W0PeKBATlsqRqJWfXkYn9pwY=
@@ -707,10 +618,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCProviderTask.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			/uYGkrc2FkfQ4HT4alseKNn/utc=
-			</data>
 			<key>hash2</key>
 			<data>
 			zGYkXpfG3uT9J/96b7TUBEPvMg11l56SjZ4sTITU3GU=
@@ -718,10 +625,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCUIKitHelper.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			zNsFqQvPho3oW+dPvCySkVmYad0=
-			</data>
 			<key>hash2</key>
 			<data>
 			VOYmZpe+iWoiQJZS2dMDM83wddK387MJVSP7DYjDEco=
@@ -729,10 +632,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCURLRequestInterceptor.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			TL37MaY832Yh0Kwh6k2FNHXieyE=
-			</data>
 			<key>hash2</key>
 			<data>
 			ADCS9AuWAcI1G2Fe8jNVj8srW6FJM244TS7GzfJnfYQ=
@@ -740,10 +639,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCURLRequestSerialization.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			6n+z/iHxGyiR7KMMOXRTFRtWARU=
-			</data>
 			<key>hash2</key>
 			<data>
 			qXhxw3KFoD0y70ZFDw2h5LOvuEBhpr+eU9kRLMMWon0=
@@ -751,10 +646,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCURLResponseSerialization.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			S+UBReEunksioY9QSOUuts55VE8=
-			</data>
 			<key>hash2</key>
 			<data>
 			4Nq5IOgchrsQtkbtNvPj4Jsgb6uVZKHWhsDFl6mIQ80=
@@ -762,10 +653,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCURLSessionManager.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			AyxIeXZCIg9bVxspJ+AGAOF/Ygs=
-			</data>
 			<key>hash2</key>
 			<data>
 			23Zm356gm67fm5kvEkCw/y9R3rrA8GYCout9ulIT0pc=
@@ -773,10 +660,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCVideoRecorder.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			OwI9rWKm9A9GEFJV3q+QBtoCGgE=
-			</data>
 			<key>hash2</key>
 			<data>
 			HF/8S4Z6Rs9fLez97iV/pnastQhlkGb2Ge0RuTSbQc4=
@@ -784,109 +667,69 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RGLCustomUIViewBuilder.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			OblYfys9luevcYhRshjqMVBTsGA=
-			</data>
 			<key>hash2</key>
 			<data>
-			348V62sCAUOhUMI95SetgqcZFZPmy2BM5PgneOGOfXc=
+			eolk38wAz2TwcZv6Pqu0BFdwZeYFOHEpPj9t+fdOVMY=
 			</data>
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RegulaCommon-Swift.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			He7I2rqX83kzUz25u9C2IpnPU74=
-			</data>
 			<key>hash2</key>
 			<data>
-			759qrsMI9HNnPXEamyIT32hQ/PblftAJu7sMAK3QdFc=
+			D/C+VyHoqrvaPl2KmIyysebjuwwxsKgP5uofEIuwuG4=
 			</data>
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Headers/RegulaCommon.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			GeDWThVUSX0Rf6amuVXoVZ27CJc=
-			</data>
 			<key>hash2</key>
 			<data>
-			PtljWbi90geZwmqgjGJbujWMs1ZfjlMHGi3knpNKito=
+			q3c3PloYRU3MVlym2+fol3qgtS6PInR9y526tDacohk=
 			</data>
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			qGOdPODHWNJi9jmFVMgIPOiTLZQ=
-			</data>
 			<key>hash2</key>
 			<data>
-			QmzvZbwqDXISEaiUKq5G1ZmPV88QjkGT89GbpPIetNk=
+			x9qYxpjgN/AQH4lwcGSjpAfNKU/e2K/yhTQ6b2i7BgE=
 			</data>
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			VBVQFhAysQ2/eSHQYcgrGzSJRmY=
-			</data>
 			<key>hash2</key>
 			<data>
-			LqvwmXIyyaC3alXbxNVD5qwAClORVb/YHGdsNMdP0mk=
+			u2aftUfBD7grs3nQToWOARUzbqvutT5avxgPRRhCp9w=
 			</data>
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			rihu8Kfrnt5sWBeNNRsAxS46zWs=
-			</data>
 			<key>hash2</key>
 			<data>
-			sGd9BM3Zq/DT2C6JTcyeVJ7U5MUkr7hOe3oYDoL9iIw=
+			L2WmKGCrtz0tIy1BZasmIq+0mZB/kTIbTDXWlD1QWME=
 			</data>
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			+qD+semLaKFaPrO5pCXzNEYp5Jc=
-			</data>
 			<key>hash2</key>
 			<data>
-			Q0q11RKFyMrYvEzT9rIxE9jBnkrb5N5Vnt6pR2R5/SY=
+			+0i07AH7esoya2sKi8OvBnyfLnZx9XOx6LhO9sUtKTg=
 			</data>
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			rihu8Kfrnt5sWBeNNRsAxS46zWs=
-			</data>
 			<key>hash2</key>
 			<data>
-			sGd9BM3Zq/DT2C6JTcyeVJ7U5MUkr7hOe3oYDoL9iIw=
+			L2WmKGCrtz0tIy1BZasmIq+0mZB/kTIbTDXWlD1QWME=
 			</data>
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			RPjlD70kH5giymBK4pICRT10vPk=
-			</data>
 			<key>hash2</key>
 			<data>
-			7J7+vQMz9cWE8mWwujRWcivzvyJzzNMffC2J76UesLg=
+			R7QopBBGdE6VTxCFKuM5omVbyUn3OWqK1yg3OeKVU1E=
 			</data>
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			k5zyvjnkHZTM5QoddgJNPz9aUZc=
-			</data>
 			<key>hash2</key>
 			<data>
 			uag30grA/UknGNI+UF7De40588rK3OqYWzjjf4pqhM4=
@@ -894,10 +737,6 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/PrivateHeaders/RGLCISSyscalls.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Jmwno9BE55lsTQWEivqDr4wdvZA=
-			</data>
 			<key>hash2</key>
 			<data>
 			3xvVK6Pf7KjRlBkf9PDfnqzaw5ruVXnhlbwLyD3F8XA=
@@ -905,32 +744,20 @@
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/RegulaCommon</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			2603A9Q4btTXk0Vmq2d2rnBSmyc=
-			</data>
 			<key>hash2</key>
 			<data>
-			umhwEp6Nu2dnVQDu1EmMMuDNbT8qVSK3ltYe7sOhUf0=
+			HoHytMdYuS3s5w7oGl2Pam2JH6CSnrIo3ZuVyXbVQRM=
 			</data>
 		</dict>
 		<key>ios-arm64/RegulaCommon.framework/_CodeSignature/CodeResources</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			vcNqeEjTYpAsBj8MPKEkV+vStW0=
-			</data>
 			<key>hash2</key>
 			<data>
-			nIrtxrsaBX8vOWw7KUrz/Gvnw4IGLX17kx950qogNz0=
+			UJ52y6MIXEp9stTJltGGaNWLzrv/Yze7fSuhuFPv7j0=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/RegulaCommon.framework.dSYM/Contents/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			HSFAVpW2KhcJCZhSOiRF27LlOl4=
-			</data>
 			<key>hash2</key>
 			<data>
 			OeL+Eg7+Fg2bw4PKG0aRNiiRGZcuq9dWb7eqBBNfaBY=
@@ -938,32 +765,20 @@
 		</dict>
 		<key>ios-arm64/dSYMs/RegulaCommon.framework.dSYM/Contents/Resources/DWARF/RegulaCommon</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			oMHgGumXfx+IxOGp7MFl5GzzQ7E=
-			</data>
 			<key>hash2</key>
 			<data>
-			460K5TNiKI5JnnWTtJmnij/gsOK9l4e1LHh4Nq9BxCM=
+			zzdDjDIjIjJo4JQahxbfT8iJFMWml50BUO1WCUUzb4g=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/RegulaCommon.framework.dSYM/Contents/Resources/Relocations/aarch64/RegulaCommon.yml</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			OWKV7S8N1QnbksG/TJrtBXDY+xI=
-			</data>
 			<key>hash2</key>
 			<data>
-			9OyzAZBlmZFHD4B9DrL79TmHIPPRDLGrdoK+ZvBPEH8=
+			QQK+9Tq/BDOr6/WzNgajs9fvsHD8h2/jj7iT3qZzrjA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/CIImage+RGLCUIInterfaceOrientation.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			jDpVYxh26EesV2tWWyDdlden/Rs=
-			</data>
 			<key>hash2</key>
 			<data>
 			nXTpAtBdiviCOwaOPefwCsJ3Q48h7762D/gSSDCrv+4=
@@ -971,10 +786,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/CVPixelBufferRef+RGLCAdditions.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			OQd/JoZXnyXsv416ZLxBhrwYwIw=
-			</data>
 			<key>hash2</key>
 			<data>
 			W+Vz4wInLYp/oRfQuo/lZqrsGE80mPfZG30lfBZa2B8=
@@ -982,10 +793,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/NSBundle+RGLCSDKBundle.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			TEbIDXeO+beijPziRwM9TX4Oh8g=
-			</data>
 			<key>hash2</key>
 			<data>
 			NzgS1amItlxnKvdmU7796HoH2vYtatT2h4eg6vxCHNc=
@@ -993,10 +800,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/NSError+RGLCAdditions.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			pGpOzJmyK6eZxZMPAeapFcIodK4=
-			</data>
 			<key>hash2</key>
 			<data>
 			XovhiaVrlo88HdmVk2TQPywrDcH/IB//UwKn5AHBSs8=
@@ -1004,10 +807,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCBaseViewController.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			tpNJgwvcv5+pwZLZ5FYbAOFPeg0=
-			</data>
 			<key>hash2</key>
 			<data>
 			H5HFarCE1GzMDD28Ai/qRbNAXg+3pdQqApPMU3iWvsM=
@@ -1015,21 +814,13 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCCamera.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			HJiHm2swsM+YZD+RKJCQl78GikQ=
-			</data>
 			<key>hash2</key>
 			<data>
-			JtuQVgW6iIwAy+FPMUM7XooVEBarIBgI0XnRzRiOFrI=
+			jLB1vbkht+EajNxWED5+pioZn5y01IhwKpefQyjOfHY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCCameraCapturePhotoOutput.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			WqcUgBbv47vWUMHZq+pWPyVSlh4=
-			</data>
 			<key>hash2</key>
 			<data>
 			IYfK3xVLWjw4u1me8lewprXoUVPskQ7riy1+aCX0dxI=
@@ -1037,10 +828,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCCameraConfiguration.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ntDmejJuWZDzswg9+7BKMr/034Y=
-			</data>
 			<key>hash2</key>
 			<data>
 			saKDZoYD6kUKKIhr6sJ3aC1r6A4WenNjK8PRZmsMKWs=
@@ -1048,10 +835,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCCameraDevice.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			mr0EAb2pMbOXqPy5NlCY9GAT8vQ=
-			</data>
 			<key>hash2</key>
 			<data>
 			gxQ9N3CwQZnwnwV1aWrWK46IWO3PchfTniWFVnzNPDc=
@@ -1059,10 +842,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCCameraMetadataDetectFacesPlugin.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			kM5HuaAUVCcK3Noe+j36vuJWAIw=
-			</data>
 			<key>hash2</key>
 			<data>
 			4DVFCCCg4KiKf5Mq9ka1dp9Almu5OycblJyD+z0T7f0=
@@ -1070,10 +849,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCCameraMetadataPlugin.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			AX0XN8+NEz6R/jGCfhOh0zHj4SA=
-			</data>
 			<key>hash2</key>
 			<data>
 			hbtCJLee5iqv0krDZ76Pvmzw6qwbatLF2yvcb8BKzcU=
@@ -1081,10 +856,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCCameraOutput.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Utzdt4HwsjTjtJ48V0/0YuvXLu4=
-			</data>
 			<key>hash2</key>
 			<data>
 			nveFWmb0kl26kjRfAWsiy9sjINwhcDK7EpORPULr9sQ=
@@ -1092,10 +863,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCCameraPhotoCaptureTask.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			6dwWHQyh3iPFLbOiU0UcBByN0ZE=
-			</data>
 			<key>hash2</key>
 			<data>
 			0OIkE5mLcXGxWyVILtGl68RLmUI7gS2KW3ZoXA2u9Sw=
@@ -1103,10 +870,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCCameraPreviewView.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			zgD0WJMSjqhlhgXyYxlEJ09aTOA=
-			</data>
 			<key>hash2</key>
 			<data>
 			STzwZoQ8kAwOsqMyUOBmGl9zVkS6gTtZcVe0v1vGL80=
@@ -1114,10 +877,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCCameraSampleBufferPlugin.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			MBqI6JBtmi2GVFkOMe6112Vy1ME=
-			</data>
 			<key>hash2</key>
 			<data>
 			/kwUpPM7bWDb4fQk0Gck3vrpIeuFmII8W1dnh1iGhno=
@@ -1125,10 +884,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCCameraSynchronizedDataPlugin.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			BnzlpxuhE2Ka1QQeLgr1mG+7w8c=
-			</data>
 			<key>hash2</key>
 			<data>
 			U7+WzSHWfa/K3yOV+qoKcAQF+Noi1V8BWbPpeNAUo+s=
@@ -1136,10 +891,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCEnvironmentMetadata.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			M07m8xh4GrD1bv3zmqQkkRGaCTk=
-			</data>
 			<key>hash2</key>
 			<data>
 			EL7cQMGGnX01i0EI7/NViJmETcL9aafKJrT4T0XNgFg=
@@ -1147,10 +898,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCHTTPRequestSerializer.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Z9QGMJhfzJJ7ekLOvDF3Lt0Yr2Y=
-			</data>
 			<key>hash2</key>
 			<data>
 			Y1q5BGsRzQK06m8F4sfoKNwz8bSxD01tvy1M9DNPVvs=
@@ -1158,10 +905,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCHTTPResponseSerializer.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			+IFmZ8x5yXOm/bHBe53DAs9pHCA=
-			</data>
 			<key>hash2</key>
 			<data>
 			yxqand0M59PgNz8qW4/mwePhp5a2pDM53cbapYDiRVk=
@@ -1169,10 +912,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCHTTPSessionManager.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			A7cx4c9rUBoPHkVzP6nwbv+JAz4=
-			</data>
 			<key>hash2</key>
 			<data>
 			ic9apaT8a/Q8+GkCbATMG2y+EL6qq2AleedyIYc/fO4=
@@ -1180,10 +919,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCLogger.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			lkuXbE2GFSceSFPp46geEYvJOpg=
-			</data>
 			<key>hash2</key>
 			<data>
 			Dguoy5dDnCYsrMGyjwtCCRd75U5JPV5vU3GUpy/pNZA=
@@ -1191,21 +926,20 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCLoggingViewController.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			4N0JXUEa4TrwIsM4Gdfq92BzcW4=
-			</data>
 			<key>hash2</key>
 			<data>
 			Ouh9dqR4fXPZw8w9l/OBG8g2/HAEkqopDKZXj1WGQQ4=
 			</data>
 		</dict>
+		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCMainThreadHelper.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			6GWaaSS6nXvx5Y1bUOZe4OxopZ2/m4k2KowZvFAFMww=
+			</data>
+		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCNetworkReachabilityManager.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			49qnS9jZ23+7MBff9nZrSqJGLtA=
-			</data>
 			<key>hash2</key>
 			<data>
 			zmrDGi28lbLbtacSQN5UeCImEvda0yxP1wuBp8VRLNc=
@@ -1213,10 +947,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCProvider.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			S64LkjvZr8UabtGdh2Qpxjk7AtI=
-			</data>
 			<key>hash2</key>
 			<data>
 			36CspCMXr29vPTdqVxQBx2H2MB9yx6G+5dkNfhf2mDA=
@@ -1224,10 +954,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCProviderHTTPMethod.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			sDH/B4DAeLyMcTsJmZ2J4QGgL8M=
-			</data>
 			<key>hash2</key>
 			<data>
 			55F5ESi35ZehTBEksYjCvmXWP9pNFXquk09HN7pvuOg=
@@ -1235,10 +961,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCProviderTarget.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Xn31hx/trlD0tKFc0gQNAK/mpoc=
-			</data>
 			<key>hash2</key>
 			<data>
 			c/nXhUB3TtmonpgtKS+W0PeKBATlsqRqJWfXkYn9pwY=
@@ -1246,10 +968,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCProviderTask.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			/uYGkrc2FkfQ4HT4alseKNn/utc=
-			</data>
 			<key>hash2</key>
 			<data>
 			zGYkXpfG3uT9J/96b7TUBEPvMg11l56SjZ4sTITU3GU=
@@ -1257,10 +975,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCUIKitHelper.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			zNsFqQvPho3oW+dPvCySkVmYad0=
-			</data>
 			<key>hash2</key>
 			<data>
 			VOYmZpe+iWoiQJZS2dMDM83wddK387MJVSP7DYjDEco=
@@ -1268,10 +982,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCURLRequestInterceptor.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			TL37MaY832Yh0Kwh6k2FNHXieyE=
-			</data>
 			<key>hash2</key>
 			<data>
 			ADCS9AuWAcI1G2Fe8jNVj8srW6FJM244TS7GzfJnfYQ=
@@ -1279,10 +989,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCURLRequestSerialization.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			6n+z/iHxGyiR7KMMOXRTFRtWARU=
-			</data>
 			<key>hash2</key>
 			<data>
 			qXhxw3KFoD0y70ZFDw2h5LOvuEBhpr+eU9kRLMMWon0=
@@ -1290,10 +996,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCURLResponseSerialization.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			S+UBReEunksioY9QSOUuts55VE8=
-			</data>
 			<key>hash2</key>
 			<data>
 			4Nq5IOgchrsQtkbtNvPj4Jsgb6uVZKHWhsDFl6mIQ80=
@@ -1301,10 +1003,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCURLSessionManager.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			AyxIeXZCIg9bVxspJ+AGAOF/Ygs=
-			</data>
 			<key>hash2</key>
 			<data>
 			23Zm356gm67fm5kvEkCw/y9R3rrA8GYCout9ulIT0pc=
@@ -1312,10 +1010,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCVideoRecorder.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			OwI9rWKm9A9GEFJV3q+QBtoCGgE=
-			</data>
 			<key>hash2</key>
 			<data>
 			HF/8S4Z6Rs9fLez97iV/pnastQhlkGb2Ge0RuTSbQc4=
@@ -1323,153 +1017,97 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RGLCustomUIViewBuilder.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			OblYfys9luevcYhRshjqMVBTsGA=
-			</data>
 			<key>hash2</key>
 			<data>
-			348V62sCAUOhUMI95SetgqcZFZPmy2BM5PgneOGOfXc=
+			eolk38wAz2TwcZv6Pqu0BFdwZeYFOHEpPj9t+fdOVMY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RegulaCommon-Swift.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			kggU8je1FbhcMSg/MjN0GlmcauE=
-			</data>
 			<key>hash2</key>
 			<data>
-			2YO3jHgykXW8DdytlHf+zdMf6hJ8ikuwEWG5I23aM+s=
+			gr9K5nOPGDYz/AEhyq7Il5UHLg60p0vZmI0D0sWAk+E=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Headers/RegulaCommon.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			GeDWThVUSX0Rf6amuVXoVZ27CJc=
-			</data>
 			<key>hash2</key>
 			<data>
-			PtljWbi90geZwmqgjGJbujWMs1ZfjlMHGi3knpNKito=
+			q3c3PloYRU3MVlym2+fol3qgtS6PInR9y526tDacohk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			emFqRI/zDiG/OFjqhmA8x3C9inU=
-			</data>
 			<key>hash2</key>
 			<data>
-			aCLCZJYLhl6QjHh5B04Cw02iPZN+P/2/qE13LOqN0bU=
+			8w0Vhmn8eoJVQcL52JswiA1mrJHz6KwZzkJ+tkk8/7k=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			VBVQFhAysQ2/eSHQYcgrGzSJRmY=
-			</data>
 			<key>hash2</key>
 			<data>
-			LqvwmXIyyaC3alXbxNVD5qwAClORVb/YHGdsNMdP0mk=
+			u2aftUfBD7grs3nQToWOARUzbqvutT5avxgPRRhCp9w=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			/13knnH9woUCkHl37gO/ohP7tEo=
-			</data>
 			<key>hash2</key>
 			<data>
-			a25YkptR0Nj+ETu5plhKUb78zudK+5mD8Al2820Qqac=
+			O4Z8ICzWMSoOaqRz47I0/kVa6WKBb7rVf5SGv3wZVc8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ALvyeBzM/r/L+T4UPBpcgBfg8XE=
-			</data>
 			<key>hash2</key>
 			<data>
-			K1vfeQ4OiRxX0k7v2WrgWBaA8kwIrUfqeouCsUuItME=
+			hfU7C/eRSJ9J1NBGF0hMOBDhgEwRn+psSH1R95Ze2uI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			/13knnH9woUCkHl37gO/ohP7tEo=
-			</data>
 			<key>hash2</key>
 			<data>
-			a25YkptR0Nj+ETu5plhKUb78zudK+5mD8Al2820Qqac=
+			O4Z8ICzWMSoOaqRz47I0/kVa6WKBb7rVf5SGv3wZVc8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			VBVQFhAysQ2/eSHQYcgrGzSJRmY=
-			</data>
 			<key>hash2</key>
 			<data>
-			LqvwmXIyyaC3alXbxNVD5qwAClORVb/YHGdsNMdP0mk=
+			u2aftUfBD7grs3nQToWOARUzbqvutT5avxgPRRhCp9w=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			aqC+ZOK2Rvjqz8BE7aXQoX9NdsI=
-			</data>
 			<key>hash2</key>
 			<data>
-			OQzm+jmy5xU2ThMBesybljf4n3AzCVQJJSwB/Vm1tn8=
+			qwLqABdM9kO9Er6/am5M+mM+PL7OKZSwifNuMGMhazw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			xzvxiTajJ3Md2+pJWrsbCh3k9N8=
-			</data>
 			<key>hash2</key>
 			<data>
-			OeO91/cbihMENfXG6D6PFb34StKuUtbXUTHaintyURU=
+			yaC1bpx3VFn5VwSTLyi6kAelTRTBAbh2RqpBhV4+5UI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/RegulaCommon.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			aqC+ZOK2Rvjqz8BE7aXQoX9NdsI=
-			</data>
 			<key>hash2</key>
 			<data>
-			OQzm+jmy5xU2ThMBesybljf4n3AzCVQJJSwB/Vm1tn8=
+			qwLqABdM9kO9Er6/am5M+mM+PL7OKZSwifNuMGMhazw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			RPjlD70kH5giymBK4pICRT10vPk=
-			</data>
 			<key>hash2</key>
 			<data>
-			7J7+vQMz9cWE8mWwujRWcivzvyJzzNMffC2J76UesLg=
+			R7QopBBGdE6VTxCFKuM5omVbyUn3OWqK1yg3OeKVU1E=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			k5zyvjnkHZTM5QoddgJNPz9aUZc=
-			</data>
 			<key>hash2</key>
 			<data>
 			uag30grA/UknGNI+UF7De40588rK3OqYWzjjf4pqhM4=
@@ -1477,10 +1115,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/PrivateHeaders/RGLCISSyscalls.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Jmwno9BE55lsTQWEivqDr4wdvZA=
-			</data>
 			<key>hash2</key>
 			<data>
 			3xvVK6Pf7KjRlBkf9PDfnqzaw5ruVXnhlbwLyD3F8XA=
@@ -1488,32 +1122,20 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/RegulaCommon</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			YLcqlCvaGKIUX/GzhGPOwKcF5+4=
-			</data>
 			<key>hash2</key>
 			<data>
-			lIx11g3okLabQB3CPFJnIXpbAS3HcWMcndOKvpmLBcM=
+			4LJN5SMepZdgCkFEyD1CoWnHR9cp4hmizUCU/3QfdqM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RegulaCommon.framework/_CodeSignature/CodeResources</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Rcf0Hev05Y/irNBT+GXMtq9JMVA=
-			</data>
 			<key>hash2</key>
 			<data>
-			ojCqpXo2cite44HiSOpCIrJwSHg0hy842rjXMG1TOBA=
+			iyD9t9+jVTcZ2IGwIqYt3i1DCcXXtGBj6WSfSIzzzuY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/RegulaCommon.framework.dSYM/Contents/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			HSFAVpW2KhcJCZhSOiRF27LlOl4=
-			</data>
 			<key>hash2</key>
 			<data>
 			OeL+Eg7+Fg2bw4PKG0aRNiiRGZcuq9dWb7eqBBNfaBY=
@@ -1521,35 +1143,23 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/RegulaCommon.framework.dSYM/Contents/Resources/DWARF/RegulaCommon</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			AH6dw8PdWwBNkaGRTeri14XfLCk=
-			</data>
 			<key>hash2</key>
 			<data>
-			v7prVGhIYkFhH4i9Tg2M4ywIaq6MGfJwhhki27mYY94=
+			EwVn+2ipuGqsgJwviDOJ20FKdCI5mTWnsROupyVZJjw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/RegulaCommon.framework.dSYM/Contents/Resources/Relocations/aarch64/RegulaCommon.yml</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			RNWgkn3AKixH5TpGmc8EE2sPma4=
-			</data>
 			<key>hash2</key>
 			<data>
-			LI+jCm1/zu4nQxoQngjsYxUaHbzOfaNcz8NDmbw4N50=
+			Ebh+vQeWgRFLASUES0wBVTh+6dKBxTK/TLi1cA3tBfs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/RegulaCommon.framework.dSYM/Contents/Resources/Relocations/x86_64/RegulaCommon.yml</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			E93YhGIMgob+SVq+uwf+VAyG0p0=
-			</data>
 			<key>hash2</key>
 			<data>
-			QpiI3pViFxQyAkS7ieC2MSjA1VDTB/lXOdTclab0I9M=
+			6lhUtUYXbswNB1aHj84rwLwTrg0pm/1MB12KZ1BzueU=
 			</data>
 		</dict>
 	</dict>

@@ -642,7 +642,10 @@
 "strAcademicTitle" = "الدرجة الأكاديمية";
 "strAccessKeyIncorrect" = "مفتاح الوصول غير صحيح";
 "strAccessibilityCameraButton" = "التقاط صورة وبدء المعالجة";
+"strAccessibilityChangeFrameButton" = "تغيير إطار الكاميرا";
 "strAccessibilityCloseButton" = "اغلاق";
+"strAccessibilitySkipButton" = "تخطي الصفحة";
+"strAccessibilitySwapCameraButton" = "تبديل الكاميرا";
 "strAccessibilityTorchButton" = "مصباح يدوي";
 "strAccompaniedby" = "مصحوب بـ";
 "strAddress" = "عنوان";

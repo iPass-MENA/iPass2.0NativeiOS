@@ -54,3 +54,4 @@
 
 // :MARK: Helpers
 #import <RegulaCommon/RGLCUIKitHelper.h>
+#import <RegulaCommon/RGLCMainThreadHelper.h>

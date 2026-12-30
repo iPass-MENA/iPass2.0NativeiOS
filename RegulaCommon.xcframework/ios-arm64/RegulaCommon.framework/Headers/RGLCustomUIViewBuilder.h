@@ -19,6 +19,7 @@ NS_ASSUME_NONNULL_BEGIN
 @interface RGLCustomUIViewBuilder : NSObject
 
 @property(readwrite, nonatomic, weak, nullable) id<RGLCustomUIViewActionDelegate> delegate;
+@property(nonatomic, copy, nullable) NSString *globalFontFamily;
 
 - (void)rebuildUIForContentView:(UIView *)contentView contentBackView:(UIView *_Nullable)contentBackView
                        withJSON:(NSDictionary *)jsonDictionary;

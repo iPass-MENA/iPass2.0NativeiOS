@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Akademik ünvan";
 "strAccessKeyIncorrect" = "Geçersiz erişim anahtarı";
 "strAccessibilityCameraButton" = "Bir resim yakalayın ve işlemeye başlayın";
+"strAccessibilityChangeFrameButton" = "Kamera Çerçevesini Değiştir";
 "strAccessibilityCloseButton" = "Kapat";
+"strAccessibilitySkipButton" = "Sayfayı Atla";
+"strAccessibilitySwapCameraButton" = "Kamerayı değiştir";
 "strAccessibilityTorchButton" = "El Feneri";
 "strAccompaniedby" = "Eşlik eden";
 "strAddress" = "Adres";

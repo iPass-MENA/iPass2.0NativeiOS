@@ -642,7 +642,10 @@
 "strAcademicTitle" = "ناونیشانی ئەکادیمی";
 "strAccessKeyIncorrect" = "کلیلی دەستپێگەیشتن نادروست";
 "strAccessibilityCameraButton" = "وێنەیەک وەربگرە و چاککردن دەست پێ بکە";
+"strAccessibilityChangeFrameButton" = "دوگمەی گۆڕینی چوارچێوەی کامێرا";
 "strAccessibilityCloseButton" = "داخستن";
+"strAccessibilitySkipButton" = "دوگمەی بازدانەوەی پەڕە";
+"strAccessibilitySwapCameraButton" = "کامێرا بگۆڕە";
 "strAccessibilityTorchButton" = "تورچ";
 "strAccompaniedby" = "هاوڕێ لەگەڵ";
 "strAddress" = "ناونیشان";

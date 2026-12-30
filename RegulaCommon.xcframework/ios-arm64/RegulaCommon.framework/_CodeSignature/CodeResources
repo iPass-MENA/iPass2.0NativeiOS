@@ -26,7 +26,7 @@
 		</data>
 		<key>Headers/RGLCCamera.h</key>
 		<data>
-		HJiHm2swsM+YZD+RKJCQl78GikQ=
+		vte19HRHHerbfI320ouaIvognb4=
 		</data>
 		<key>Headers/RGLCCameraCapturePhotoOutput.h</key>
 		<data>
@@ -92,6 +92,10 @@
 		<data>
 		4N0JXUEa4TrwIsM4Gdfq92BzcW4=
 		</data>
+		<key>Headers/RGLCMainThreadHelper.h</key>
+		<data>
+		mhOCudRBtW+wlCOSWEjN/ZEglJM=
+		</data>
 		<key>Headers/RGLCNetworkReachabilityManager.h</key>
 		<data>
 		49qnS9jZ23+7MBff9nZrSqJGLtA=
@@ -138,39 +142,39 @@
 		</data>
 		<key>Headers/RGLCustomUIViewBuilder.h</key>
 		<data>
-		OblYfys9luevcYhRshjqMVBTsGA=
+		aXnSYaJYMW/pEQmeoL4M2ICjEwE=
 		</data>
 		<key>Headers/RegulaCommon-Swift.h</key>
 		<data>
-		He7I2rqX83kzUz25u9C2IpnPU74=
+		5Dj2mIRerW/gLWPTAFrmas7se0A=
 		</data>
 		<key>Headers/RegulaCommon.h</key>
 		<data>
-		GeDWThVUSX0Rf6amuVXoVZ27CJc=
+		I5aSBAruenc/tBQEJJ9uLu+wRDk=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		qGOdPODHWNJi9jmFVMgIPOiTLZQ=
+		QNMgcF7z9WG6Mw0RpUdiTHv3RWA=
 		</data>
 		<key>Modules/RegulaCommon.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		VBVQFhAysQ2/eSHQYcgrGzSJRmY=
+		RvVrd3Oa5z2N9uS66MR2agRP5bI=
 		</data>
 		<key>Modules/RegulaCommon.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		rihu8Kfrnt5sWBeNNRsAxS46zWs=
+		UMa2+3hSb+DJ7FP3dMMHEuwk80g=
 		</data>
 		<key>Modules/RegulaCommon.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		+qD+semLaKFaPrO5pCXzNEYp5Jc=
+		hk+uBmhWeqxc5FjF9qDTOVuHiXA=
 		</data>
 		<key>Modules/RegulaCommon.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		rihu8Kfrnt5sWBeNNRsAxS46zWs=
+		UMa2+3hSb+DJ7FP3dMMHEuwk80g=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		RPjlD70kH5giymBK4pICRT10vPk=
+		+ONGj0gnxfVAiPqvie9QsKMSyKA=
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
@@ -222,7 +226,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JtuQVgW6iIwAy+FPMUM7XooVEBarIBgI0XnRzRiOFrI=
+			jLB1vbkht+EajNxWED5+pioZn5y01IhwKpefQyjOfHY=
 			</data>
 		</dict>
 		<key>Headers/RGLCCameraCapturePhotoOutput.h</key>
@@ -337,6 +341,13 @@
 			Ouh9dqR4fXPZw8w9l/OBG8g2/HAEkqopDKZXj1WGQQ4=
 			</data>
 		</dict>
+		<key>Headers/RGLCMainThreadHelper.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			6GWaaSS6nXvx5Y1bUOZe4OxopZ2/m4k2KowZvFAFMww=
+			</data>
+		</dict>
 		<key>Headers/RGLCNetworkReachabilityManager.h</key>
 		<dict>
 			<key>hash2</key>
@@ -418,56 +429,56 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			348V62sCAUOhUMI95SetgqcZFZPmy2BM5PgneOGOfXc=
+			eolk38wAz2TwcZv6Pqu0BFdwZeYFOHEpPj9t+fdOVMY=
 			</data>
 		</dict>
 		<key>Headers/RegulaCommon-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			759qrsMI9HNnPXEamyIT32hQ/PblftAJu7sMAK3QdFc=
+			D/C+VyHoqrvaPl2KmIyysebjuwwxsKgP5uofEIuwuG4=
 			</data>
 		</dict>
 		<key>Headers/RegulaCommon.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PtljWbi90geZwmqgjGJbujWMs1ZfjlMHGi3knpNKito=
+			q3c3PloYRU3MVlym2+fol3qgtS6PInR9y526tDacohk=
 			</data>
 		</dict>
 		<key>Modules/RegulaCommon.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LqvwmXIyyaC3alXbxNVD5qwAClORVb/YHGdsNMdP0mk=
+			u2aftUfBD7grs3nQToWOARUzbqvutT5avxgPRRhCp9w=
 			</data>
 		</dict>
 		<key>Modules/RegulaCommon.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sGd9BM3Zq/DT2C6JTcyeVJ7U5MUkr7hOe3oYDoL9iIw=
+			L2WmKGCrtz0tIy1BZasmIq+0mZB/kTIbTDXWlD1QWME=
 			</data>
 		</dict>
 		<key>Modules/RegulaCommon.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Q0q11RKFyMrYvEzT9rIxE9jBnkrb5N5Vnt6pR2R5/SY=
+			+0i07AH7esoya2sKi8OvBnyfLnZx9XOx6LhO9sUtKTg=
 			</data>
 		</dict>
 		<key>Modules/RegulaCommon.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sGd9BM3Zq/DT2C6JTcyeVJ7U5MUkr7hOe3oYDoL9iIw=
+			L2WmKGCrtz0tIy1BZasmIq+0mZB/kTIbTDXWlD1QWME=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7J7+vQMz9cWE8mWwujRWcivzvyJzzNMffC2J76UesLg=
+			R7QopBBGdE6VTxCFKuM5omVbyUn3OWqK1yg3OeKVU1E=
 			</data>
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>

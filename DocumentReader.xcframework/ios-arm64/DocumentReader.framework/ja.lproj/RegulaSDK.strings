@@ -642,7 +642,10 @@
 "strAcademicTitle" = "学位";
 "strAccessKeyIncorrect" = "アクセスキーが間違っています";
 "strAccessibilityCameraButton" = "画像を取得して処理を開始します";
+"strAccessibilityChangeFrameButton" = "カメラフレームを変更";
 "strAccessibilityCloseButton" = "閉じる";
+"strAccessibilitySkipButton" = "ページをスキップ";
+"strAccessibilitySwapCameraButton" = "カメラを切り替え";
 "strAccessibilityTorchButton" = "懐中電灯";
 "strAccompaniedby" = "同伴者";
 "strAddress" = "住所";

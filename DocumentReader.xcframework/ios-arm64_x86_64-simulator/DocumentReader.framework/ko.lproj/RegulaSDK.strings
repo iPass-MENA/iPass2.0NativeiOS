@@ -642,7 +642,10 @@
 "strAcademicTitle" = "학위";
 "strAccessKeyIncorrect" = "액세스 키가 올바르지 않음";
 "strAccessibilityCameraButton" = "이미지를 캡처하고 처리 시작";
+"strAccessibilityChangeFrameButton" = "카메라 프레임 변경";
 "strAccessibilityCloseButton" = "닫기";
+"strAccessibilitySkipButton" = "페이지 건너뛰기";
+"strAccessibilitySwapCameraButton" = "카메라 전환";
 "strAccessibilityTorchButton" = "손전등";
 "strAccompaniedby" = "동반자";
 "strAddress" = "주소";

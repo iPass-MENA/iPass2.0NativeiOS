@@ -77,8 +77,8 @@ let package = Package(
             path: "DocumentReader.xcframework"),
         .binaryTarget(
             name: "DocumentReaderCore",
-            url: "https://github.com/iPass-MENA/iPass2.0NativeiOS/releases/download/Regula9.10/DocumentReaderCore.xcframework.zip",
-            checksum: "d9887e363b572d321bcc1f65cfcbdbb9ee1d0a3d0b6f61d7244f16367e77450a"),
+            url: "https://github.com/iPass-MENA/iPass2.0NativeiOS/releases/download/9.12/DocumentReaderCore.xcframework.zip",
+            checksum: "d5e70196ddecc50f9c3d8c3a5dd159f5390afbe2ef1e94f360179d729e932370"),
         .binaryTarget(
             name: "RegulaCommon",
             path: "RegulaCommon.xcframework"),
@@ -87,4 +87,3 @@ let package = Package(
             path: "Facia.xcframework"),
     ]
 )
-

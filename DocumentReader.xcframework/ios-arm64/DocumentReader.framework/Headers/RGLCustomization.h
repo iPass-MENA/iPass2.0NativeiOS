@@ -4,6 +4,7 @@
 
 @class RGLDocumentReaderBaseCameraViewController;
 @class RGLUIConfiguration;
+@class RGLUIConfigurationBuilder;
 
 /// Tags can be used to override SDK's camera view controller buttons. Hide overroden button via RGLFunctionality.
 typedef NS_ENUM(NSInteger, RGLCustomButtonTag) {
@@ -32,6 +33,10 @@ NS_SWIFT_NAME(Customization)
 
 /// Allows you to set a visual theme for buttons controls. Default: RGLCustomizationThemeClear.
 @property(nonatomic, assign) RGLCustomizationTheme theme;
+
+/// Font family used by SDK UI elements when a more specific font is not configured.
+/// Set to nil to use the system font family. Default: nil.
+@property(nonatomic, copy, nullable) NSString *globalFontFamily;
 
 /// If it's set to true, the animation showing how to position a document will be displayed. Default: false.
 @property(nonatomic, assign) BOOL showHelpAnimation;
@@ -260,6 +265,8 @@ NS_SWIFT_NAME(Customization)
 @property(nonatomic, assign) CGFloat livenessAnimationPositionMultiplier;
 
 @property(nonatomic, strong, nullable) RGLUIConfiguration *uiConfiguration;
+
+- (void)updateUIConfigurationWithBuilderBlock:(void (NS_NOESCAPE ^ _Nonnull)(RGLUIConfigurationBuilder * _Nonnull builder))builderBlock NS_SWIFT_NAME(updateUIConfiguration(_:));
 
 @property(nonatomic, strong, nullable) NSDictionary *customUILayerJSON;
 

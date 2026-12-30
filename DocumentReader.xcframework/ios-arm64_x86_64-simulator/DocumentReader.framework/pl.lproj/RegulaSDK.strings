@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Tytuł";
 "strAccessKeyIncorrect" = "Nieprawidłowy kod dostępu";
 "strAccessibilityCameraButton" = "Zrób zdjęcie i rozpocznij przetwarzanie";
+"strAccessibilityChangeFrameButton" = "Zmień ramkę aparatu";
 "strAccessibilityCloseButton" = "Zamknij";
+"strAccessibilitySkipButton" = "Pomiń stronę";
+"strAccessibilitySwapCameraButton" = "Przełącz kamerę";
 "strAccessibilityTorchButton" = "Latarka";
 "strAccompaniedby" = "W towarzystwie";
 "strAddress" = "Adres";

@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Học vị";
 "strAccessKeyIncorrect" = "Khóa truy cập không đúng";
 "strAccessibilityCameraButton" = "Chụp ảnh và bắt đầu xử lý";
+"strAccessibilityChangeFrameButton" = "Thay đổi khung camera";
 "strAccessibilityCloseButton" = "Đóng";
+"strAccessibilitySkipButton" = "Bỏ qua trang";
+"strAccessibilitySwapCameraButton" = "Chuyển đổi camera";
 "strAccessibilityTorchButton" = "Đèn pin";
 "strAccompaniedby" = "Kèm theo";
 "strAddress" = "Địa chỉ";

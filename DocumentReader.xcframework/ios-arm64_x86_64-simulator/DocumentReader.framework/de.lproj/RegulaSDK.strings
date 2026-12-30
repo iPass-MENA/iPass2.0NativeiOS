@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Akademischer Grad";
 "strAccessKeyIncorrect" = "Falscher Zugangsschlüssel";
 "strAccessibilityCameraButton" = "Bild aufnehmen und Bearbeitung starten";
+"strAccessibilityChangeFrameButton" = "Kamerarahmen ändern";
 "strAccessibilityCloseButton" = "Schließen";
+"strAccessibilitySkipButton" = "Seite überspringen";
+"strAccessibilitySwapCameraButton" = "Kamera wechseln";
 "strAccessibilityTorchButton" = "Taschenlampe";
 "strAccompaniedby" = "Begleitet von";
 "strAddress" = "Adresse";

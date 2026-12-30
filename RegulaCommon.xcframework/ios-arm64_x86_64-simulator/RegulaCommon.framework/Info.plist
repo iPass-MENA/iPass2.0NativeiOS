@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>BuildMachineOSBuild</key>
-	<string>24B91</string>
+	<string>25G72</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleExecutable</key>
@@ -17,7 +17,7 @@
 	<key>CFBundlePackageType</key>
 	<string>FMWK</string>
 	<key>CFBundleShortVersionString</key>
-	<string>9.10.3025</string>
+	<string>9.12.3207</string>
 	<key>CFBundleSupportedPlatforms</key>
 	<array>
 		<string>iPhoneSimulator</string>
@@ -27,19 +27,19 @@
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
-	<string>22C146</string>
+	<string>24A94232</string>
 	<key>DTPlatformName</key>
 	<string>iphonesimulator</string>
 	<key>DTPlatformVersion</key>
-	<string>18.2</string>
+	<string>27.1</string>
 	<key>DTSDKBuild</key>
-	<string>22C146</string>
+	<string>24A94232</string>
 	<key>DTSDKName</key>
-	<string>iphonesimulator18.2</string>
+	<string>iphonesimulator27.1</string>
 	<key>DTXcode</key>
-	<string>1620</string>
+	<string>2710</string>
 	<key>DTXcodeBuild</key>
-	<string>16C5032a</string>
+	<string>27A9275</string>
 	<key>MinimumOSVersion</key>
 	<string>15.0</string>
 	<key>UIDeviceFamily</key>

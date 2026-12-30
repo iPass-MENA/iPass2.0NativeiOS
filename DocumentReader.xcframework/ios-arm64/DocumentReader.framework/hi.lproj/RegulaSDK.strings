@@ -642,7 +642,10 @@
 "strAcademicTitle" = "शैक्षणिक शीर्षक";
 "strAccessKeyIncorrect" = "गलत एक्सेस कुंजी";
 "strAccessibilityCameraButton" = "एक छवि कैप्चर करें और प्रसंस्करण शुरू करें";
+"strAccessibilityChangeFrameButton" = "कैमरा फ़्रेम बदलें";
 "strAccessibilityCloseButton" = "बंद करे";
+"strAccessibilitySkipButton" = "पेज छोड़ें";
+"strAccessibilitySwapCameraButton" = "कैमरा बदलें";
 "strAccessibilityTorchButton" = "टॉर्च लाइट";
 "strAccompaniedby" = "साथ में";
 "strAddress" = "पता";

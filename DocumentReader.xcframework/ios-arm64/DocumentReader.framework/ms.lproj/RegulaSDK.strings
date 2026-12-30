@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Tajuk akedemik";
 "strAccessKeyIncorrect" = "Kunci akses salah";
 "strAccessibilityCameraButton" = "Tangkap gambar dan mulakan pemprosesan";
+"strAccessibilityChangeFrameButton" = "Tukar Bingkai Kamera";
 "strAccessibilityCloseButton" = "Tutup";
+"strAccessibilitySkipButton" = "Langkau Halaman";
+"strAccessibilitySwapCameraButton" = "Tukar kamera";
 "strAccessibilityTorchButton" = "Lampu suluh";
 "strAccompaniedby" = "Disertai oleh";
 "strAddress" = "Alamat";

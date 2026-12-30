@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Academische titel";
 "strAccessKeyIncorrect" = "Foute toegangscode";
 "strAccessibilityCameraButton" = "Leg een beeld vast en start de verwerking";
+"strAccessibilityChangeFrameButton" = "Camerakader wijzigen";
 "strAccessibilityCloseButton" = "Sluit";
+"strAccessibilitySkipButton" = "Pagina overslaan";
+"strAccessibilitySwapCameraButton" = "Camera wisselen";
 "strAccessibilityTorchButton" = "Zaklamp";
 "strAccompaniedby" = "Begeleid door";
 "strAddress" = "Adres";

@@ -642,7 +642,10 @@
 "strAcademicTitle" = "學術頭銜";
 "strAccessKeyIncorrect" = "訪問金鑰不正確";
 "strAccessibilityCameraButton" = "捕獲影像並開始處理";
+"strAccessibilityChangeFrameButton" = "更換相機邊框";
 "strAccessibilityCloseButton" = "關閉";
+"strAccessibilitySkipButton" = "跳過頁面";
+"strAccessibilitySwapCameraButton" = "切換攝像頭";
 "strAccessibilityTorchButton" = "火炬";
 "strAccompaniedby" = "伴奏";
 "strAddress" = "地址";

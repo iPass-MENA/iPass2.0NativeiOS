@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Oppiarvo";
 "strAccessKeyIncorrect" = "Väärä käyttöavain";
 "strAccessibilityCameraButton" = "Ota kuva ja aloita käsittely";
+"strAccessibilityChangeFrameButton" = "Vaihda kameran rajaus";
 "strAccessibilityCloseButton" = "Sulje";
+"strAccessibilitySkipButton" = "Ohita sivu";
+"strAccessibilitySwapCameraButton" = "Vaihda kamera";
 "strAccessibilityTorchButton" = "Taskulamppu";
 "strAccompaniedby" = "Kanssamatkustaja";
 "strAddress" = "Osoite";

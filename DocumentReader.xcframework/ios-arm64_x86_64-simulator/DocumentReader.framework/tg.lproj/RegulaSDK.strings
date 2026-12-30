@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Унвони илмӣ";
 "strAccessKeyIncorrect" = "Калиди дастрасии нодуруст";
 "strAccessibilityCameraButton" = "Снимок гиред ва коркардро оғоз кунед";
+"strAccessibilityChangeFrameButton" = "Чаҳорчӯбаи камераро иваз кунед";
 "strAccessibilityCloseButton" = "Пӯшидан";
+"strAccessibilitySkipButton" = "Тугмаи \"Гузаштан аз саҳифа\"";
+"strAccessibilitySwapCameraButton" = "Камераро иваз кунед";
 "strAccessibilityTorchButton" = "чароғак";
 "strAccompaniedby" = "Шахси ҳамроҳикунанда";
 "strAddress" = "Суроға";

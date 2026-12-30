@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Академиялык наам";
 "strAccessKeyIncorrect" = "Жараксыз кирүү ачкычы";
 "strAccessibilityCameraButton" = "Сүрөткө тартып, иштеп баштаңыз";
+"strAccessibilityChangeFrameButton" = "Камеранын рамкасын өзгөртүү";
 "strAccessibilityCloseButton" = "Жабуу";
+"strAccessibilitySkipButton" = "Баракты өткөрүп жиберүү";
+"strAccessibilitySwapCameraButton" = "Камераны которуу";
 "strAccessibilityTorchButton" = "Кол чырак";
 "strAccompaniedby" = "Коштоочу адам";
 "strAddress" = "Дарек";

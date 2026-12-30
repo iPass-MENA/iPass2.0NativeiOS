@@ -22,5 +22,4 @@ framework module RegulaCommon {
 
 module RegulaCommon.Swift {
   header "RegulaCommon-Swift.h"
-  requires objc
 }

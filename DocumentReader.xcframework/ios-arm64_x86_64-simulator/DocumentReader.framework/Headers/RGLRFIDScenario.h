@@ -1,4 +1,5 @@
 #import <Foundation/Foundation.h>
+#import <CoreNFC/CoreNFC.h>
 #import <DocumentReader/RGLMacros.h>
 
 typedef enum {
@@ -119,7 +120,7 @@ NS_SWIFT_NAME(RFIDScenario)
 @property(nonatomic, assign) int onlineTAToSignDataType;
 @property(nonatomic, assign) BOOL onlineTA;
 @property(nonatomic, assign) BOOL writeEid;
-@property(nonatomic, assign) RGLRFIDSdkProfilerType profilerType;
+@property(nonatomic, assign) RGLRFIDSdkProfilerType profilerType RGL_DEPRECATED(9.3, "The SDK always uses sptDoc9303_LDS_PKI_Maintenance.");
 @property(nonatomic, assign) RGLRFIDAuthenticationProcedureType authProcType;
 @property(nonatomic, assign) RGLRFIDAccessControlProcedureType baseSMProcedure;
 @property(nonatomic, assign) RGLRFIDPasswordType pacePasswordType;
@@ -157,6 +158,11 @@ NS_SWIFT_NAME(RFIDScenario)
 @property(nonatomic, strong, nullable) NSString *documentNumber;
 @property(nonatomic, strong, nullable) NSString *dateOfBirth;
 @property(nonatomic, strong, nullable) NSString *dateOfExpiry;
+/**
+ Polling options for a native NFC session.
+ Default: `NFCPollingISO14443`.
+ */
+@property(nonatomic, assign) NFCPollingOption nfcPollingOptions;
 @property(nonatomic, assign) BOOL authorizedSTSignature;
 @property(nonatomic, assign) BOOL authorizedSTQSignature;
 @property(nonatomic, assign) BOOL authorizedWriteDG17;

@@ -68,6 +68,9 @@ typedef NS_ERROR_ENUM(RGLCCameraErrorDomain, RGLCCameraError) {
 
 - (BOOL)start:(NSError * _Nullable *)error;
 - (void)stop;
+- (void)refreshPreviewOrientation;
+- (CGFloat)videoRotationAngle;
+- (void)setRequestedResolution:(CMVideoDimensions)requestedResolution;
 
 - (void)updateCaptureDeviceFormat:(nullable AVCaptureDeviceFormat *)captureDeviceFormat
                   depthDataFormat:(nullable AVCaptureDeviceFormat *)depthDataFormat

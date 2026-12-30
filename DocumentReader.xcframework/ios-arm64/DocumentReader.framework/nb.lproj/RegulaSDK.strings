@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Akademisk tittel";
 "strAccessKeyIncorrect" = "Ugyldig tilgangsnøkkel";
 "strAccessibilityCameraButton" = "Ta et bilde og begynn å behandle";
+"strAccessibilityChangeFrameButton" = "Endre kameraramme";
 "strAccessibilityCloseButton" = "Lukk";
+"strAccessibilitySkipButton" = "Hopp over side";
+"strAccessibilitySwapCameraButton" = "Bytt kamera";
 "strAccessibilityTorchButton" = "Lommelykt";
 "strAccompaniedby" = "Akkompagnert av";
 "strAddress" = "Adresse";

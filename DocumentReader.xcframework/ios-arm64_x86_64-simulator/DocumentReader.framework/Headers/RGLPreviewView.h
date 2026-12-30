@@ -14,6 +14,7 @@ NS_SWIFT_NAME(PreviewView)
 @property(readonly, nonatomic, strong, nullable) AVCaptureSession *session;
 
 - (void)showCaptureEffect;
+- (void)setCameraOverlayVisible:(BOOL)visible animated:(BOOL)animated;
 - (void)setCameraPreviewView:(RGLCCameraPreviewView *)view;
 
 @end

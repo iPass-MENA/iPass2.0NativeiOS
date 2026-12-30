@@ -642,7 +642,10 @@
 "strAcademicTitle" = "学位";
 "strAccessKeyIncorrect" = "访问密钥不正确";
 "strAccessibilityCameraButton" = "拍摄图像并开始处理";
+"strAccessibilityChangeFrameButton" = "更改相机框架";
 "strAccessibilityCloseButton" = "关";
+"strAccessibilitySkipButton" = "跳过页面";
+"strAccessibilitySwapCameraButton" = "切换摄像头";
 "strAccessibilityTorchButton" = "手电筒";
 "strAccompaniedby" = "陪同人";
 "strAddress" = "地址";

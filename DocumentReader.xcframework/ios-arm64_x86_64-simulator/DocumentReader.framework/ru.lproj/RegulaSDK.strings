@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Ученое звание";
 "strAccessKeyIncorrect" = "Неверный ключ доступа";
 "strAccessibilityCameraButton" = "Сделать снимок и запустить обработку";
+"strAccessibilityChangeFrameButton" = "Сменить рамку камеры";
 "strAccessibilityCloseButton" = "Закрыть";
+"strAccessibilitySkipButton" = "Пропустить страницу";
+"strAccessibilitySwapCameraButton" = "Переключить камеру";
 "strAccessibilityTorchButton" = "Фонарик";
 "strAccompaniedby" = "Сопровождающее лицо";
 "strAddress" = "Адрес";

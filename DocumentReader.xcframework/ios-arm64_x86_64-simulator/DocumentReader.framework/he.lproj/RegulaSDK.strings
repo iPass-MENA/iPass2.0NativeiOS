@@ -642,7 +642,10 @@
 "strAcademicTitle" = "תואר אקדמי";
 "strAccessKeyIncorrect" = "מפתח הגישה שגוי";
 "strAccessibilityCameraButton" = "צילום תמונה והתחלת העיבוד";
+"strAccessibilityChangeFrameButton" = "שנה את מסגרת המצלמה";
 "strAccessibilityCloseButton" = "סגירה";
+"strAccessibilitySkipButton" = "דלג על הדף";
+"strAccessibilitySwapCameraButton" = "החלף מצלמה";
 "strAccessibilityTorchButton" = "פנס";
 "strAccompaniedby" = "בליווי של";
 "strAddress" = "כתובת";

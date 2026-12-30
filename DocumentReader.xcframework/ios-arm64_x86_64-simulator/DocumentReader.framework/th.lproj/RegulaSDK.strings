@@ -642,7 +642,10 @@
 "strAcademicTitle" = "ตำแหน่งทางวิชาการ";
 "strAccessKeyIncorrect" = "กุญแจเข้าถึงไม่ถูกต้อง";
 "strAccessibilityCameraButton" = "จับภาพและเริ่มดำเนินการขั้นตอน";
+"strAccessibilityChangeFrameButton" = "เปลี่ยนกรอบกล้อง";
 "strAccessibilityCloseButton" = "ปิด";
+"strAccessibilitySkipButton" = "ข้ามหน้า";
+"strAccessibilitySwapCameraButton" = "สลับกล้อง";
 "strAccessibilityTorchButton" = "ไฟฉาย";
 "strAccompaniedby" = "พร้อมกันกับ";
 "strAddress" = "ที่อยู่";

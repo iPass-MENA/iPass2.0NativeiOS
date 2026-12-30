@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Titlul academic";
 "strAccessKeyIncorrect" = "Cheie de acces incorectă";
 "strAccessibilityCameraButton" = "Capturați o imagine și începeți procesarea";
+"strAccessibilityChangeFrameButton" = "Schimbă încadrarea camerei";
 "strAccessibilityCloseButton" = "Închide";
+"strAccessibilitySkipButton" = "Sari pagina";
+"strAccessibilitySwapCameraButton" = "Comută camera";
 "strAccessibilityTorchButton" = "Lanternă";
 "strAccompaniedby" = "Acompaniat(ă) de";
 "strAddress" = "Adresa";

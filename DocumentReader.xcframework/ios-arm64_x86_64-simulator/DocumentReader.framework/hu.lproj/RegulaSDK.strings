@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Akadémiai titulus";
 "strAccessKeyIncorrect" = "Nem megfelelő hozzáférési kulcs";
 "strAccessibilityCameraButton" = "Készítsen egy képet és indítsa el a feldolgozást";
+"strAccessibilityChangeFrameButton" = "Kamerakeret váltása";
 "strAccessibilityCloseButton" = "Bezárás";
+"strAccessibilitySkipButton" = "Lap kihagyása";
+"strAccessibilitySwapCameraButton" = "Kamera váltása";
 "strAccessibilityTorchButton" = "Zseblámpa";
 "strAccompaniedby" = "Vele utazó";
 "strAddress" = "Cím";

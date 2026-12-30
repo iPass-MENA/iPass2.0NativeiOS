@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Akademisk titel";
 "strAccessKeyIncorrect" = "Ogiltig åtkomstnyckel";
 "strAccessibilityCameraButton" = "Ta en bild och börja bearbeta";
+"strAccessibilityChangeFrameButton" = "Byt kameraram";
 "strAccessibilityCloseButton" = "Stäng";
+"strAccessibilitySkipButton" = "Hoppa över sida";
+"strAccessibilitySwapCameraButton" = "Byt kamera";
 "strAccessibilityTorchButton" = "Ficklampa";
 "strAccompaniedby" = "Åtföljd av";
 "strAddress" = "Adress";

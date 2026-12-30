@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Ilmiy unvon";
 "strAccessKeyIncorrect" = "Noto'g'ri kirish kaliti";
 "strAccessibilityCameraButton" = "Rasmga oling va ishlov berishni boshlang";
+"strAccessibilityChangeFrameButton" = "Kamera ramkasini o'zgartirish";
 "strAccessibilityCloseButton" = "Yopish";
+"strAccessibilitySkipButton" = "Sahifani o'tkazib yuborish";
+"strAccessibilitySwapCameraButton" = "Kamerani almashtirish";
 "strAccessibilityTorchButton" = "Chiroq";
 "strAccompaniedby" = "Hamrohlik qiluvchi shaxs";
 "strAddress" = "Manzil";

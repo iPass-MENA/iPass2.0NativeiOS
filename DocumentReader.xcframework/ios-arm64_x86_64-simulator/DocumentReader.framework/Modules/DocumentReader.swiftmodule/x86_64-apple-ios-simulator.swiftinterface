@@ -5,6 +5,7 @@
 import DeveloperToolsSupport
 @_exported import DocumentReader
 import Foundation
+import RegulaCommon
 import Swift
 import SwiftUI
 import UIKit
@@ -18,6 +19,11 @@ import _SwiftConcurrencyShims
   @objc public static var statusTextFont: UIKit::UIFont {
     @objc get
   }
+  @objc(statusTextFontWithFamilyName:) public static func statusTextFont(familyName: Swift::String?) -> UIKit::UIFont
   @objc override dynamic public init()
   @objc deinit
+}
+@objc extension UIKit::UIView {
+  @objc(rgl_setOrderedAccessibilityElements:) @_Concurrency::MainActor @preconcurrency dynamic public func rgl_setOrderedAccessibilityElements(_ elements: [UIKit::UIView])
+  @objc(rgl_postScreenChangedNotificationForElement:) @_Concurrency::MainActor @preconcurrency dynamic public func rgl_postScreenChangedNotification(for element: Any?)
 }

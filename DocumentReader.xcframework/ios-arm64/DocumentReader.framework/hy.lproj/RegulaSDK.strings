@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Գիտական կոչումը";
 "strAccessKeyIncorrect" = "Սխալ մուտքի բանալի";
 "strAccessibilityCameraButton" = "Լուսանկարել և գործարկել մշակումը";
+"strAccessibilityChangeFrameButton" = "Փոխարինել տեսախցիկի շրջանակը";
 "strAccessibilityCloseButton" = "Փակել";
+"strAccessibilitySkipButton" = "Բաց թողնել էջը";
+"strAccessibilitySwapCameraButton" = "Փոխարկել տեսախցիկը";
 "strAccessibilityTorchButton" = "Լապտերիկ";
 "strAccompaniedby" = "Ուղեկցող անձը";
 "strAddress" = "Հասցե";

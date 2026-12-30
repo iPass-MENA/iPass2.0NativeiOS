@@ -346,7 +346,9 @@ extern "C" {
 #if __has_warning("-Watimport-in-framework-header")
 #pragma clang diagnostic ignored "-Watimport-in-framework-header"
 #endif
+@import Foundation;
 @import ObjectiveC;
+@import UIKit;
 #endif
 
 #endif // defined(__OBJC__)
@@ -371,11 +373,18 @@ extern "C" {
 #if defined(__OBJC__)
 
 @class UIFont;
+@class NSString;
 SWIFT_CLASS("_TtC14DocumentReader8RGLFonts")
 @interface RGLFonts : NSObject
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) UIFont * _Nonnull statusTextFont;)
 + (UIFont * _Nonnull)statusTextFont SWIFT_WARN_UNUSED_RESULT;
++ (UIFont * _Nonnull)statusTextFontWithFamilyName:(NSString * _Nullable)familyName SWIFT_WARN_UNUSED_RESULT;
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
+@end
+
+@interface UIView (SWIFT_EXTENSION(DocumentReader))
+- (void)rgl_setOrderedAccessibilityElements:(NSArray<UIView *> * _Nonnull)elements;
+- (void)rgl_postScreenChangedNotificationForElement:(id _Nullable)element;
 @end
 
 #endif // defined(__OBJC__)

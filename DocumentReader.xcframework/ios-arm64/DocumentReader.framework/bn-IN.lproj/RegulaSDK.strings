@@ -642,7 +642,10 @@
 "strAcademicTitle" = "প্রাতিষ্ঠানিক যোগ্যতা";
 "strAccessKeyIncorrect" = "অ্যাক্সেস কী ভুল";
 "strAccessibilityCameraButton" = "একটি ছবি তুলুন এবং প্রক্রিয়া শুরু করুন";
+"strAccessibilityChangeFrameButton" = "ক্যামেরার ফ্রেম পরিবর্তন করুন";
 "strAccessibilityCloseButton" = "বন্ধ করুন";
+"strAccessibilitySkipButton" = "পৃষ্ঠা এড়িয়ে যান";
+"strAccessibilitySwapCameraButton" = "ক্যামেরা পরিবর্তন করুন";
 "strAccessibilityTorchButton" = "টর্চ / হ্যান্ডলাইট";
 "strAccompaniedby" = "অনুষঙ্গী";
 "strAddress" = "ঠিকানা";

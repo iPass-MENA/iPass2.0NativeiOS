@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Titre académique";
 "strAccessKeyIncorrect" = "Accès à la clé incorrect";
 "strAccessibilityCameraButton" = "Capturer une image puis lancer l'analyse";
+"strAccessibilityChangeFrameButton" = "Changer le cadre de la caméra";
 "strAccessibilityCloseButton" = "Fermer";
+"strAccessibilitySkipButton" = "Passer la page";
+"strAccessibilitySwapCameraButton" = "Changer de caméra";
 "strAccessibilityTorchButton" = "Torche";
 "strAccompaniedby" = "Accompagné par";
 "strAddress" = "Adresse";

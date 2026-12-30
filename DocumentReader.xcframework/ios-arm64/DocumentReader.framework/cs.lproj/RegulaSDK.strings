@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Akademický titul";
 "strAccessKeyIncorrect" = "Špatný přístupový klíč";
 "strAccessibilityCameraButton" = "Pořiďte snímek a začněte s jeho zpracováním";
+"strAccessibilityChangeFrameButton" = "Změnit rámeček fotoaparátu";
 "strAccessibilityCloseButton" = "Zavřít";
+"strAccessibilitySkipButton" = "Přeskočit stránku";
+"strAccessibilitySwapCameraButton" = "Přepnout fotoaparát";
 "strAccessibilityTorchButton" = "Svítilna";
 "strAccompaniedby" = "Doprovázeno";
 "strAddress" = "Adresa";

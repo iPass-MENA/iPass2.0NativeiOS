@@ -642,7 +642,10 @@
 "strAcademicTitle" = "Ακαδημαϊκός τίτλος";
 "strAccessKeyIncorrect" = "Μη έγκυρο κλειδί πρόσβασης";
 "strAccessibilityCameraButton" = "Πραγματοποιήστε τη λήψη εικόνας και ξεκινήστε την επεξεργασία";
+"strAccessibilityChangeFrameButton" = "Αλλαγή πλαισίου κάμερας";
 "strAccessibilityCloseButton" = "Κλείσιμο";
+"strAccessibilitySkipButton" = "Παράλειψη σελίδας";
+"strAccessibilitySwapCameraButton" = "Εναλλαγή κάμερας";
 "strAccessibilityTorchButton" = "Φακός";
 "strAccompaniedby" = "Συνοδεύεται από";
 "strAddress" = "Διεύθυνση";

@@ -117,7 +117,7 @@ RGL_EMPTY_INIT_UNAVAILABLE
 
 - (UIColor *)colorForItem:(RGLCustomizationColor)item;
 - (UIFont *)fontForItem:(RGLCustomizationFont)item;
-- (UIImage *)imageForItem:(RGLCustomizationImage)item;
+- (nullable UIImage *)imageForItem:(RGLCustomizationImage)item;
 - (NSNumber *)timingForItem:(RGLCustomizationTiming)item;
 - (UIViewContentMode)contentModeForItem:(RGLCustomizationContentMode)item;
 
@@ -130,7 +130,7 @@ RGL_EMPTY_INIT_UNAVAILABLE
 
 - (void)setColor:(UIColor *)color forItem:(RGLCustomizationColor)item;
 - (void)setFont:(UIFont *)font forItem:(RGLCustomizationFont)item;
-- (void)setImage:(UIImage *)image forItem:(RGLCustomizationImage)item;
+- (void)setImage:(nullable UIImage *)image forItem:(RGLCustomizationImage)item;
 - (void)setTiming:(NSNumber *)timing forItem:(RGLCustomizationTiming)item;
 - (void)setContentMode:(UIViewContentMode)contentMode forItem:(RGLCustomizationContentMode)item;
 

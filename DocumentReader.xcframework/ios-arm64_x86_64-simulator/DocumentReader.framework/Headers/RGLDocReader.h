@@ -309,6 +309,10 @@ RGL_EMPTY_INIT_UNAVAILABLE
  */
 - (void)startNewPage;
 /**
+ Removes the last processed page of the current document
+ */
+- (void)clearLastPage;
+/**
  It's used to start a scanning process
  */
 - (void)startNewSession;
